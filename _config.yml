@@ -16,7 +16,7 @@ timezone: Europe/Madrid
 
 title: rg4rrido # the main title
 
-tagline: SysAdmin | ASIR | Ciberseguridad | Preparando eJPTv2 | CTFs # it will display as the subtitle
+tagline: Systems Administrator | Cybersecurity & Pentesting | eJPTv2 Certified # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
   Writeups, HomeLab, Certs...

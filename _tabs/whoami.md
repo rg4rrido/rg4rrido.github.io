@@ -7,7 +7,7 @@ order: 4
 
 Soy Raúl Garrido (rg4rrido), Técnico Superior en Administración de Sistemas Informáticos en Red (ASIR), con experiencia práctica en administración de infraestructura, gestión de identidades y soporte IT en entornos corporativos.
 
-Actualmente estoy dando el salto activamente hacia la ciberseguridad ofensiva y el hacking ético, profundizando en metodologías de pentesting mediante formación práctica, laboratorios y resolución de CTFs. A corto plazo, mi objetivo es obtener la certificación **eJPTv2** (certificación práctica de pentesting), mientras sigo construyendo experiencia real en seguridad ofensiva.
+Actualmente estoy dando el salto activamente hacia la ciberseguridad ofensiva y el hacking ético, profundizando en metodologías de pentesting mediante formación práctica, laboratorios y resolución de CTFs. Ya he obtenido la certificación **eJPTv2** (certificación práctica de pentesting), y mis próximos objetivos son la **CPTS** de HackTheBox y la **PNPT** de TCM Security, mientras sigo construyendo experiencia real en seguridad ofensiva.
 
 <p align="center">
     <a href="https://github.com/rg4rrido"><img src="https://img.shields.io/badge/GitHub-rg4rrido-181717?style=flat&logo=github" alt="GitHub" /></a>
@@ -18,6 +18,7 @@ Actualmente estoy dando el salto activamente hacia la ciberseguridad ofensiva y 
 - - -
 
 ```bash
+
 root@rg4rrido:~$ neofetch
 
        _nnnn_              rg4rrido@whoami
@@ -25,12 +26,13 @@ root@rg4rrido:~$ neofetch
      @p~qp~~qMb            OS: ASIR (SysAdmin)
      M|@||@) M|            Role: SysAdmin → Pentester
      @,----.JM|            Shell: zsh
-    JS^\__/  qKL            Uptime: eJPTv2
-   dZP        qKRb          Packages: Metasploit, OWASP, CTFs
-  dZP          qKKb         Target: eJPTv2 → CPTS → OSCP
- fZP            SMMb
+    JS^\__/  qKL            Uptime: Always learning
+   dZP        qKRb          Certifications: eJPTv2 ✓
+  dZP          qKKb         Packages: Metasploit, OWASP, CTFs
+ fZP            SMMb        Target: CPTS → PNPT → OSCP
  HZM            MMMM
  FqM            MMMM
+
 ```
 
 ## Tecnologías y competencias
@@ -67,6 +69,75 @@ root@rg4rrido:~$ neofetch
 </tr>
 </table>
 
+</div>
+
+- - -
+
+## Certificaciones 
+
+<div style="
+  display:flex;
+  align-items:center;
+  gap:24px;
+  margin:2rem 0;
+  padding:20px 0;
+  border-top:1px solid var(--border-color);
+  border-bottom:1px solid var(--border-color);
+  font-family:'JetBrains Mono','Fira Code',Consolas,monospace;
+  flex-wrap:wrap;
+">
+
+  <img
+    src="/assets/img/tabs/whoami/eJPT.png"
+    alt="Certificación eJPTv2"
+    style="
+      width:110px;
+      height:110px;
+      object-fit:contain;
+      flex-shrink:0;
+    "
+  />
+
+  <div style="flex:1;min-width:200px;">
+
+    <div style="
+      font-size:.75rem;
+      letter-spacing:2px;
+      opacity:.55;
+      margin-bottom:8px;
+    ">
+      CERTIFICACIÓN · INE SECURITY
+    </div>
+
+    <div style="
+      font-size:1.6rem;
+      font-weight:700;
+      line-height:1.3;
+      margin-bottom:5px;
+    ">
+      eJPTv2
+    </div>
+
+    <div style="
+      font-size:.9rem;
+      opacity:.7;
+      margin-bottom:14px;
+    ">
+      Junior Penetration Tester
+    </div>
+
+    <div style="
+      display:flex;
+      align-items:center;
+      gap:8px;
+      font-size:.8rem;
+      color:#2ecc71;
+    ">
+      <span style="font-size:1rem;">✓</span>
+      <span>Certified</span>
+    </div>
+
+  </div>
 </div>
 
 - - -

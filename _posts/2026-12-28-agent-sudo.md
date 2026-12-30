@@ -2,7 +2,7 @@
 title: "Agent Sudo TryHackMe"
 date: 2026-12-28 17:29:39 +0100
 categories: [CTF, TryHackMe]
-tags: [easy steganography, bruteforce, privilege-escalation, sudo]
+tags: [easy, eJPTv2, steganography, bruteforce, privilege-escalation, sudo]
 image:
   path: /assets/img/posts/2026-12-28-agent-sudo/00-tryhackme.webp
   alt: Banner

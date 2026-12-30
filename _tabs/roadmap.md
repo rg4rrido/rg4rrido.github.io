@@ -12,8 +12,7 @@ experiencia como técnico de sistemas (ASIR, sysadmin en entornos
 corporativos). Hice el curso de introducción al hacking de
 [Hack4u](https://hack4u.io/curso/introduccion-al-hacking) completo y
 lo recomiendo sin dudarlo como primer contacto serio con el
-pentesting. Con esa base es con la que estoy planteando el resto de
-la ruta.
+pentesting. Con esa base construí el resto de la ruta.
 
 Si tú no tienes esos fundamentos (redes, Linux, Windows), te
 recomiendo cursar el CFGS de Administración de Sistemas Informáticos
@@ -25,39 +24,120 @@ gusta realmente. Cuando tengas claro que el pentesting es lo tuyo,
 una opción gratuita es hacer el path **Jr Penetration Tester** de
 [TryHackMe](https://tryhackme.com/), documentando y repasando todo lo que aprendas.
 
-Después de la eJPTv2 seguramente meta también el curso de Python
-ofensivo de Hack4u antes de seguir con lo siguiente — no está en las
-tarjetas de abajo porque es un complemento, no una certificación,
-pero lo apunto aquí porque forma parte del plan real.
+Ya conseguí la **eJPTv2**, así que ahora mi foco está en la **CPTS**
+de HackTheBox y la **PNPT** de TCM Security como siguientes
+certificaciones prácticas.
 
-<div style="display:flex;flex-direction:column;gap:0.9rem;margin-top:1.5rem;">
+<div style="margin:2rem 0;">
 
-  <div style="border-left:3px solid #2ecc71;padding:0.8rem 1.1rem;background:var(--card-bg);border-radius:8px;">
-    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;">
-      <strong style="font-size:1.05rem;">🎯 eJPTv2</strong>
-      <span style="font-size:0.72rem;font-weight:600;padding:3px 10px;border-radius:999px;background:rgba(46,204,113,0.15);color:#2ecc71;">EN CURSO</span>
+  <!-- ENCABEZADO -->
+  <div style="margin-bottom:1.5rem;">
+    <div style="font-size:.7rem;font-weight:800;letter-spacing:2px;color:#3498db;">
+      CYBERSECURITY / LEARNING PATH
     </div>
+    <h2 style="margin:8px 0;font-weight:800;">
+      Mi ruta de certificaciones
+    </h2>
+    <p style="font-size:.85rem;opacity:.7;">
+      Mi camino hacia el pentesting y la seguridad ofensiva.
+    </p>
   </div>
 
-  <div style="border-left:3px solid #f1c40f;padding:0.8rem 1.1rem;background:var(--card-bg);border-radius:8px;">
-    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;">
-      <strong style="font-size:1.05rem;">🐧 LPIC-1</strong>
-      <span style="font-size:0.72rem;font-weight:600;padding:3px 10px;border-radius:999px;background:rgba(241,196,15,0.15);color:#f1c40f;">PRÓXIMAMENTE</span>
+  <!-- CPTS -->
+  <div style="display:flex;align-items:center;gap:15px;
+  padding:18px;margin-bottom:12px;
+  border:1px solid rgba(52,152,219,.5);
+  border-left:4px solid #3498db;
+  border-radius:12px;background:var(--card-bg);">
+
+    <div style="font-size:.7rem;opacity:.5;font-weight:bold;">01</div>
+
+    <div style="width:65px;height:65px;flex-shrink:0;
+    display:flex;align-items:center;justify-content:center;
+    border-radius:10px;background:rgba(52,152,219,.1);">
+      <img src="/assets/img/tabs/roadmap/cpts.png"
+      alt="Hack The Box"
+      style="max-width:85%;max-height:85%;object-fit:contain;">
     </div>
+
+    <div style="flex:1;min-width:0;">
+      <span style="font-size:.65rem;font-weight:800;
+      color:#3498db;letter-spacing:1px;">PRÓXIMO OBJETIVO</span>
+      <h3 style="margin:4px 0;font-size:1.25rem;">CPTS</h3>
+      <div style="font-size:.78rem;opacity:.7;">
+        Hack The Box · Penetration Testing
+      </div>
+    </div>
+
+    <div style="color:#3498db;font-size:1.3rem;">↗</div>
   </div>
 
-  <div style="border-left:3px solid #95a5a6;padding:0.8rem 1.1rem;background:var(--card-bg);border-radius:8px;">
-    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;">
-      <strong style="font-size:1.05rem;">🚩 CPTS (HackTheBox)</strong>
-      <span style="font-size:0.72rem;font-weight:600;padding:3px 10px;border-radius:999px;background:rgba(149,165,166,0.15);color:#95a5a6;">FUTURO</span>
+  <!-- PNPT -->
+  <div style="display:flex;align-items:center;gap:15px;
+  padding:18px;margin-bottom:12px;
+  border:1px solid rgba(52,152,219,.5);
+  border-left:4px solid #3498db;
+  border-radius:12px;background:var(--card-bg);">
+
+    <div style="font-size:.7rem;opacity:.5;font-weight:bold;">02</div>
+
+    <div style="width:65px;height:65px;flex-shrink:0;
+    display:flex;align-items:center;justify-content:center;
+    border-radius:10px;background:rgba(52,152,219,.1);">
+      <img src="/assets/img/tabs/roadmap/pnpt.webp"
+      alt="TCM Security"
+      style="max-width:85%;max-height:85%;object-fit:contain;">
     </div>
+
+    <div style="flex:1;min-width:0;">
+      <span style="font-size:.65rem;font-weight:800;
+      color:#3498db;letter-spacing:1px;">PRÓXIMO OBJETIVO</span>
+      <h3 style="margin:4px 0;font-size:1.25rem;">PNPT</h3>
+      <div style="font-size:.78rem;opacity:.7;">
+        TCM Security · Practical Pentesting
+      </div>
+    </div>
+
+    <div style="color:#3498db;font-size:1.3rem;">↗</div>
   </div>
 
-  <div style="border-left:3px solid #95a5a6;padding:0.8rem 1.1rem;background:var(--card-bg);border-radius:8px;">
-    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;">
-      <strong style="font-size:1.05rem;">🛡️ OSCP</strong>
-      <span style="font-size:0.72rem;font-weight:600;padding:3px 10px;border-radius:999px;background:rgba(149,165,166,0.15);color:#95a5a6;">FUTURO</span>
+  <!-- OSCP -->
+  <div style="display:flex;align-items:center;gap:15px;
+  padding:18px;margin-bottom:12px;
+  border:1px solid rgba(128,128,128,.25);
+  border-left:4px solid #888;
+  border-radius:12px;background:var(--card-bg);opacity:.8;">
+
+    <div style="font-size:.7rem;opacity:.5;font-weight:bold;">03</div>
+
+    <div style="width:65px;height:65px;flex-shrink:0;
+    display:flex;align-items:center;justify-content:center;
+    border-radius:10px;background:rgba(128,128,128,.1);">
+      <img src="/assets/img/tabs/roadmap/oscp.png"
+      alt="OffSec"
+      style="max-width:85%;max-height:85%;object-fit:contain;">
     </div>
+
+    <div style="flex:1;min-width:0;">
+      <span style="font-size:.65rem;font-weight:800;
+      color:#999;letter-spacing:1px;">OBJETIVO FUTURO</span>
+      <h3 style="margin:4px 0;font-size:1.25rem;">OSCP</h3>
+      <div style="font-size:.78rem;opacity:.7;">
+        OffSec · Offensive Security
+      </div>
+    </div>
+
+    <div style="font-size:1.2rem;">🔒</div>
+  </div>
+
+  <!-- PIE -->
+  <div style="display:flex;justify-content:space-between;
+  padding-top:12px;margin-top:18px;
+  border-top:1px solid var(--main-border-color);
+  font-size:.65rem;letter-spacing:1px;opacity:.55;">
+    <span>01 — 03 CERTIFICACIONES</span>
+    <span>EL CAMINO CONTINÚA...</span>
   </div>
 
 </div>
+
